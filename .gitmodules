@@ -1,0 +1,18 @@
+[submodule "android"]
+	path = android
+	url = https://github.com/SeaBathy/seabathy-android.git
+[submodule "web-app"]
+	path = web-app
+	url = https://github.com/SeaBathy/seabathy-web.git
+[submodule "desktop"]
+	path = desktop
+	url = https://github.com/SeaBathy/seabathy-desktop.git
+[submodule "bathypicker"]
+	path = bathypicker
+	url = https://github.com/SeaBathy/BathyPicker.git
+[submodule "at5-chart-maker"]
+	path = at5-chart-maker
+	url = https://github.com/SeaBathy/AT5-Chart-Maker.git
+[submodule "website"]
+	path = website
+	url = https://github.com/SeaBathy/website.git
